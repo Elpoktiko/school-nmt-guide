@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>НМТ України: путівник вступника</title>
+<meta name="description" content="Україномовний путівник про НМТ: предмети, формат, підготовка та вибір четвертого предмета.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#f5f8ff;--ink:#14213d;--blue:#1f4fd8;--sun:#ffd23f;--line:#c9d5f2;--card:#fff;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1630;--ink:#e8eeff;--blue:#8fadff;--line:#2c3a66;--card:#162142}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1630;--ink:#e8eeff;--blue:#8fadff;--line:#2c3a66;--card:#162142}
+*{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 18px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.2}
+h1{font-size:clamp(2rem,9vw,3.6rem);margin:24px 0 12px}
+h2{font-size:1.35rem;margin:48px 0 14px;border-bottom:4px solid var(--sun);padding-bottom:8px}
+a{color:var(--blue)}
+.note{background:var(--sun);color:#14213d;padding:14px 16px;border-radius:6px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row span:last-child{text-align:right}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}
+label{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;cursor:pointer}
+input{appearance:none;width:20px;height:20px;border:2px solid var(--blue);margin:0;flex:none}
+input:checked{background:var(--blue);box-shadow:inset 0 0 0 3px var(--card)}
+input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+output{display:block;margin-top:14px;font-weight:600}
+details{border-bottom:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>НМТ: тест, що відкриває двері до вишу</h1>
+<p>Національний мультипредметний тест — це комп’ютерне вступне випробування, яке під час воєнного стану проводять замість традиційного ЗНО.</p>
+<p class="note"><strong>НМТ-2027, станом на 21 грудня 2026 року:</strong> остаточну модель ще не затверджено. Верховна Рада не ухвалила закон, а офіційних дат реєстрації немає. Нижче наведено формат 2026 року.</p>
+
+<h2>Формат за моделлю 2026 року</h2>
+<div class="row"><span>Перший блок, 120 хвилин</span><span>Українська мова, математика</span></div>
+<div class="row"><span>Перерва</span><span>20 хвилин</span></div>
+<div class="row"><span>Другий блок, 120 хвилин</span><span>Історія України, предмет на вибір</span></div>
+<div class="row"><span>Шкала оцінювання</span><span>100–200 балів із кожного предмета</span></div>
+
+<h2>Оберіть четвертий предмет</h2>
+<div class="opts" id="opts"></div>
+<output id="out" aria-live="polite">Позначте предмет, щоб побачити свій набір.</output>
+<p>Перед вибором перевірте, які предмети враховує ваша спеціальність і з якими коефіцієнтами.</p>
+
+<h2>Календар</h2>
+<div class="row"><span>Реєстрація у 2026 році</span><span>5 березня – 2 квітня</span></div>
+<div class="row"><span>Реєстрація у 2027 році</span><span>Очікується орієнтовно в березні</span></div>
+<div class="row"><span>Основна сесія</span><span>Орієнтовно травень–червень</span></div>
+
+<h2>Що змінюють у 2027 році</h2>
+<div class="row"><span>Законопроєкт №15440</span><span>Зберігає модель «3+1» (основний)</span></div>
+<div class="row"><span>Законопроєкт №15440-1</span><span>Пропонує скоротити до трьох предметів</span></div>
+<div class="row"><span>Формат у два дні</span><span>Обговорюють, не затверджено</span></div>
+<div class="row"><span>Перескладання предмета</span><span>Обговорюють, не затверджено</span></div>
+<p>Освітній комітет Ради рекомендував основний законопроєкт, але голосування в залі ще не було. Тому найрозумніше готуватися до чотирьох предметів і стежити за новинами УЦОЯО.</p>
+
+<h2>Реєстрація крок за кроком</h2>
+<div class="row"><span>Крок 1</span><span>Створіть персональний кабінет на сайті УЦОЯО</span></div>
+<div class="row"><span>Крок 2</span><span>Заповніть дані та завантажте потрібні документи</span></div>
+<div class="row"><span>Крок 3</span><span>Оберіть предмет на вибір і місце тестування</span></div>
+<div class="row"><span>Крок 4</span><span>Перевірте заявку до закінчення реєстрації</span></div>
+<p>Минулого року був додатковий період реєстрації 11–16 травня для тих, хто з поважної причини не встиг або отримав відмову.</p>
+
+<h2>Що перевіряють у кожному предметі</h2>
+<details><summary>Українська мова</summary>Орфографія, лексика, синтаксис, робота з текстом.</details>
+<details><summary>Математика</summary>Числа, вирази, рівняння, функції, геометрія, ймовірність.</details>
+<details><summary>Історія України</summary>Події, постаті, карти, історичні джерела, причини та наслідки.</details>
+<details><summary>Предмет на вибір</summary>Залежить від обраного предмета. Завдання різних типів: вибір відповіді, відповідність, коротка відповідь.</details>
+
+<h2>План підготовки до травня</h2>
+<div class="row"><span>Грудень – січень</span><span>Діагностика, список слабких тем</span></div>
+<div class="row"><span>Лютий – березень</span><span>Систематичне повторення тем, реєстрація</span></div>
+<div class="row"><span>Квітень</span><span>Тренувальні тести на комп’ютері з таймером</span></div>
+<div class="row"><span>Травень</span><span>Повторення помилок, відпочинок перед тестом</span></div>
+
+<h2>Часті запитання</h2>
+<details><summary>Чи можна змінити предмет після реєстрації?</summary>Ні, його обирають під час реєстрації, тому вирішуйте заздалегідь за вимогами вишу й спеціальності.</details>
+<details><summary>Де дізнаватися нові правила?</summary>На сайті УЦОЯО та МОН. Дати з’являться після ухвалення закону й наказу МОН.</details>
+<details><summary>Чи ця сторінка офіційна?</summary>Ні, це інформаційний довідник. Остаточні умови завжди перевіряйте в офіційних джерелах.</details>
+
+<h2>Як готуватися</h2>
+<details open><summary>Почніть із діагностики</summary>Пройдіть тест минулих років без підказок і випишіть теми з помилками.</details>
+<details><summary>Займайтеся потроху, але регулярно</summary>Чотири коротші заняття на тиждень корисніші за одне дуже довге.</details>
+<details><summary>Тренуйтеся на комп’ютері з таймером</summary>Так ви звикнете до інтерфейсу та розподілу часу в блоці.</details>
+
+<h2>Офіційні джерела</h2>
+<p><a href="https://testportal.gov.ua" target="_blank" rel="noopener">Український центр оцінювання якості освіти</a><br>
+<a href="https://mon.gov.ua" target="_blank" rel="noopener">Міністерство освіти і науки України</a></p>
+<p><small>Це неофіційний інформаційний сайт.</small></p>
+</main>
+<script>
+const box=document.getElementById('opts'),out=document.getElementById('out');
+['Українська література','Англійська мова','Німецька мова','Французька мова','Іспанська мова','Біологія','Географія','Фізика','Хімія'].forEach(s=>{
+const l=document.createElement('label'),i=document.createElement('input');
+i.type='radio';i.name='s';
+i.onchange=()=>out.textContent='Ваш набір: українська мова, математика, історія України, '+(s.endsWith('мова')?s[0].toLowerCase()+s.slice(1):s==='Українська література'?'українська література':s.toLowerCase())+'.';
+l.append(i,s);box.append(l);
+});
+</script>
+</body>
+</html>
